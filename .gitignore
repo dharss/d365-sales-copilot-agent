@@ -1,0 +1,6 @@
+*.zip
+out/
+.env
+*.secret.json
+node_modules/
+.vscode/
